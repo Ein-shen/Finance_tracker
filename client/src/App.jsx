@@ -40,7 +40,8 @@ import { Manage } from './pages/admin/Manage.jsx'
 import { BarChartComponent } from './components/BarChartComponent.jsx'
 
 // ==========================================
-// LOADING SCREEN
+// LOADING SCREEN finance loading section
+
 // ==========================================
 import { HashLoader } from "react-spinners"
 
