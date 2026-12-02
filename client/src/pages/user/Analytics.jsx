@@ -117,7 +117,7 @@ export const Analytics = () => {
   return (
     <div className="w-full md:pt-0">
       {/* HEADER */}
-      <div className="w-full flex flex-row justify-between items-center px-4 sm:px-8 md:px-12 lg:px-20">
+      <div className="w-full flex flex-row justify-between items-center px-4 sm:px-8 md:px-12 lg:px-20 animation-delay-100 animate-fade-in">
         <h1 className="font-mono text-xl sm:text-2xl  flex flex-row gap-1 items-center theme-text">
           
           <img src="https://img.icons8.com/?size=100&id=aLTVTLhwbxnK&format=png&color=000000" alt="analytics" height={24} width={24} />
@@ -126,7 +126,7 @@ export const Analytics = () => {
       </div>
 
       {/* MONTH FILTER BAR */}
-      <div className="mt-4 px-4 sm:px-8 md:px-12 lg:px-20 flex flex-wrap items-center gap-3">
+      <div className="mt-4 px-4 sm:px-8 md:px-12 lg:px-20 flex flex-wrap items-center gap-3  animation-delay-100 animate-fade-in">
         <select
           value={filterMonth}
           onChange={(e) => setFilterMonth(e.target.value)}
@@ -142,7 +142,7 @@ export const Analytics = () => {
       </div>
 
       {/* ANALYTICS CONTENT */}
-      <div className="mt-8 px-4 sm:px-8 md:px-12 lg:px-20 pb-10">
+      <div className="mt-8 px-4 sm:px-8 md:px-12 lg:px-20 pb-10 animation-delay-200 animate-fade-in">
         {loadingAnalytics && (
           <HashLoader size={20} color="#dddfe9" />
         )}
@@ -170,7 +170,7 @@ export const Analytics = () => {
             </div>
 
             {/* SCHEDULE */}
-            <div className="theme-card rounded-md w-full py-5 px-5">
+            <div className="theme-card rounded-md w-full py-5 px-5 ">
               <h2 className="font-mono text-lg flex flex-row items-center gap-1 theme-text mb-4">
                 <img src="https://img.icons8.com/?size=100&id=zvUXnOTfR89R&format=png&color=000000" alt="sched" height={20} width={20}/>
                 Schedule</h2>
