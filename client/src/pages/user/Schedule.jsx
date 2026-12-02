@@ -581,7 +581,7 @@ export const Schedule = () => {
   return (
     <div className="w-full md:pt-0">
       {/* HEADER */}
-      <div className="w-full flex flex-row justify-between items-center px-4 sm:px-8 md:px-12 lg:px-20">
+      <div className="w-full flex flex-row justify-between items-center px-4 sm:px-8 md:px-12 lg:px-20 animation-delay-100 animate-fade-in">
         <h1 className="font-mono items-center flex flex-row gap-1 text-xl sm:text-2xl theme-text">
         <img src="https://img.icons8.com/?size=100&id=zvUXnOTfR89R&format=png&color=000000" alt="sched" height={24} width={24}/>
           Schedule
@@ -601,7 +601,7 @@ export const Schedule = () => {
       </div>
 
       {/* MONTH FILTER BAR */}
-      <div className="mt-4 px-4 sm:px-8 md:px-12 lg:px-20 flex flex-wrap items-center gap-3">
+      <div className="mt-4 px-4 sm:px-8 md:px-12 lg:px-20 flex flex-wrap items-center gap-3 animation-delay-200 animate-fade-in">
         <div ref={monthMenuRef} className="relative">
           {/* trigger button */}
           <button
