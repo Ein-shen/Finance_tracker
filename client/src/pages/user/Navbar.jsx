@@ -112,13 +112,13 @@ export const Navbar = () => {
         </button>
 
         {/* profile + dropdown */}
-        <div ref={menuRef} className="relative ml-auto flex items-center gap-3">
+        <div ref={menuRef} className="relative ml-auto flex items-center gap-4">
 
 
           
           <Toogle />
 
-          <div className='flex flex-row'>
+          <div className='flex flex-row gap-2'>
               <div
               onClick={() => navigate('/dashboard/account')}
               className="h-9 w-9 cursor-pointer overflow-hidden rounded-full border border-white bg-blue-500"
@@ -133,7 +133,7 @@ export const Navbar = () => {
               onClick={() => setShowAccount((prev) => !prev)}
               aria-haspopup="menu"
               aria-expanded={showAccount}
-              className="rounded-lg p-1 opacity-60 transition hover:opacity-100"
+              className="rounded-lg p-1 opacity-60 transition hover:opacity-100 "
             >
               <ChevronDown
                 size={20}
