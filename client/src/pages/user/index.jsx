@@ -32,7 +32,7 @@ export const Index = () => {
   return (
     <div className="w-full px-4 sm:px-8 md:px-12 lg:px-20 md:pt-2">
 
-      <div className="flex flex-row items-center justify-between">
+      <div className="flex flex-row items-center justify-between animation-delay-100 animate-fade-in">
         <h1 className="font-mono text-xl flex flex-row gap-1 items-center  sm:text-2xl theme-text">
           <img src="https://img.icons8.com/?size=100&id=aOXlHTOpHruk&format=png&color=000000" alt="overview" height={24} width={24} />
           Financial overview
@@ -56,7 +56,7 @@ export const Index = () => {
       <div className="mt-6 px-5 pt-0 sm:pt-10">
 
         {/* CARDS */}
-        <div className="flex flex-col gap-6 sm:gap-8">
+        <div className="flex flex-col gap-6 sm:gap-8 animation-delay-200 animate-fade-in">
           <AmountSalary />
           <BillAmount />
           <MInusSalary />
@@ -65,7 +65,7 @@ export const Index = () => {
         {analytics && (
           <>
             {/* TOTALS */}
-            <div className="flex flex-row w-full gap-5 pt-10">
+            <div className="flex flex-row w-full gap-5 pt-10 animation-delay-200 animate-fade-in">
 
               <div className="theme-card rounded-xl w-full">
                 <h2 className="font-mono text-xl theme-text text-center p-2">
@@ -82,7 +82,7 @@ export const Index = () => {
                 />
               </div>
 
-              <div className="theme-card rounded-xl w-full">
+              <div className="theme-card rounded-xl w-full animation-delay-200 animate-fade-in">
                 <h2 className="font-mono text-xl theme-text text-center p-2">
                   Total transaction
                 </h2>
@@ -100,7 +100,7 @@ export const Index = () => {
             </div>
 
             {/* CHARTS */}
-            <div className="flex flex-col lg:flex-row gap-5 pt-5 pb-10">
+            <div className="flex flex-col lg:flex-row gap-5 pt-5 pb-10 animation-delay-200 animate-fade-in">
 
               {/* TRANSACTIONS */}
               <div className="theme-card rounded-xl w-full py-5 px-5">
