@@ -4,7 +4,7 @@ import { Navbar } from './Navbar'
 
 export const Dashboard = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background animation-delay-100 animate-fade-in">
       <Navbar />
       <Leftsidebar />
 
