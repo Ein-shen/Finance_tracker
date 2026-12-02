@@ -221,7 +221,7 @@ export const Home = () => {
   return (
     <main className="min-h-screen overflow-hidden bg-[#0c0c0c] text-white">
       {/* Navigation */}
-      <header className="border-b border-white/[0.08]">
+      <header className="border-b border-white/[0.08] animate-fade-in animation-delay-100">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
           <Link to="/" className="flex items-center gap-3">
             <Logo />
@@ -260,7 +260,7 @@ export const Home = () => {
       <section className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-2 lg:gap-16 lg:py-28">
         <div className="absolute left-0 top-20 -z-0 h-64 w-64 rounded-full bg-orange-500/10 blur-[100px]" />
 
-        <div className="relative z-10">
+        <div className="relative z-10 animation-delay-200 animate-fade-in">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-orange-400/20 bg-orange-400/[0.08] px-3 py-1.5 text-xs font-medium text-orange-300">
             <span className="h-2 w-2 rounded-full bg-orange-400" />
             Take control of your finances
@@ -306,7 +306,7 @@ export const Home = () => {
           </div>
         </div>
 
-        <div className="relative z-10">
+        <div className="relative z-10 animation-delay-200 animate-fade-in">
           <DashboardPreview />
         </div>
       </section>
@@ -314,7 +314,7 @@ export const Home = () => {
       {/* Features */}
       <section
         id="features"
-        className="scroll-mt-20 border-y border-white/[0.06] bg-[#111111] px-5 py-20 sm:px-8 sm:py-24"
+        className="scroll-mt-20 border-y border-white/[0.06] bg-[#111111] px-5 py-20 sm:px-8 sm:py-24 animation-delay-200 animate-fade-in"
       >
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-2xl text-center">
@@ -356,7 +356,7 @@ export const Home = () => {
       {/* How it works */}
       <section
         id="how-it-works"
-        className="scroll-mt-20 px-5 py-20 sm:px-8 sm:py-24"
+        className="scroll-mt-20 px-5 py-20 sm:px-8 sm:py-24 animation-delay-200 animate-fade-in"
       >
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
           <div>
@@ -413,7 +413,7 @@ export const Home = () => {
       </section>
 
       {/* Call to action */}
-      <section className="px-5 pb-20 sm:px-8 sm:pb-24">
+      <section className="px-5 pb-20 sm:px-8 sm:pb-24 animation-delay-200 animate-fade-in">
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl border border-orange-400/20 bg-[#17130f] px-6 py-12 text-center sm:px-12 sm:py-16">
           <div className="absolute left-1/2 top-0 h-40 w-96 -translate-x-1/2 rounded-full bg-orange-500/10 blur-3xl" />
 
@@ -441,7 +441,7 @@ export const Home = () => {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-white/[0.08] px-5 py-7 sm:px-8">
+      <footer className="border-t border-white/[0.08] px-5 py-7 sm:px-8 animation-delay-200 animate-fade-in">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 sm:flex-row">
           <Link to="/" className="flex items-center gap-2">
             <Logo size="h-7 w-7" />
