@@ -219,11 +219,11 @@ export const Account = () => {
 
   return (
     <div className="h-screen w-full">
-      <div className="w-full flex flex-row justify-between items-center px-4 sm:px-8 md:px-12 lg:px-20 gap-4">
+      <div className="w-full flex flex-row justify-between items-center px-4 sm:px-8 md:px-12 lg:px-20 gap-4 animation-delay-100 animate-fade-in">
         <h1 className="font-mono text-lg sm:text-2xl theme-text">Account</h1>
       </div>
 
-      <div className="w-full flex flex-col items-center pt-15 px-20">
+      <div className="w-full flex flex-col items-center pt-15 px-20 animation-delay-200 animate-fade-in">
 
         <div className='w-md theme-card flex flex-col items rounded-md flex  items-center py-10'>
 
