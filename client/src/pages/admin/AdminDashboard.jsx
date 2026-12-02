@@ -8,7 +8,7 @@ import { Bottombar } from './Bottombar'
 
 export const AdminDashboard = () => {
   return (
-    <div >
+    <div className='animate-fade-in animation-delay-100' >
       <Upperbar />
       <Bottombar />
       
